@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventDesk.App", "src\EventDesk.App\EventDesk.App.csproj", "{2B7F6E10-91C4-4D0B-8A3E-6F1D4C58B202}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventDesk.Core", "src\EventDesk.Core\EventDesk.Core.csproj", "{8D1B2C54-3F0A-4E37-9B61-5C2E7A90D101}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EventDesk.Tests", "tests\EventDesk.Tests\EventDesk.Tests.csproj", "{C46A9D33-7E25-4B8F-A0D7-13E95B7CF303}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2B7F6E10-91C4-4D0B-8A3E-6F1D4C58B202}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B7F6E10-91C4-4D0B-8A3E-6F1D4C58B202}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B7F6E10-91C4-4D0B-8A3E-6F1D4C58B202}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B7F6E10-91C4-4D0B-8A3E-6F1D4C58B202}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D1B2C54-3F0A-4E37-9B61-5C2E7A90D101}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D1B2C54-3F0A-4E37-9B61-5C2E7A90D101}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D1B2C54-3F0A-4E37-9B61-5C2E7A90D101}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D1B2C54-3F0A-4E37-9B61-5C2E7A90D101}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C46A9D33-7E25-4B8F-A0D7-13E95B7CF303}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C46A9D33-7E25-4B8F-A0D7-13E95B7CF303}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C46A9D33-7E25-4B8F-A0D7-13E95B7CF303}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C46A9D33-7E25-4B8F-A0D7-13E95B7CF303}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
