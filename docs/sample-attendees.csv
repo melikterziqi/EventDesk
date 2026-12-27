@@ -1,0 +1,4 @@
+FullName,Email,Phone
+Leyla Aydin,leyla.aydin@example.com,+90 555 000 1122
+Stefan Markov,stefan.markov@example.com,
+Broken Row,not-an-email,
